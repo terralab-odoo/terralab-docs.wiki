@@ -1,6 +1,6 @@
 We support two primary ways to create a TerraLab Sales Order.
 
-# Processing a Sales Order before submitting Samples
+## Processing a Sales Order before submitting Samples
 
 1. Create empty Sales Order with status Quotation (draft)
 2. Add TerraLab Products as order lines
@@ -9,4 +9,4 @@ We support two primary ways to create a TerraLab Sales Order.
 5. Add one or more TerraLab Samples to the order
 6. Add one or more TerraLab Products to each Sample
 
-# Submitting Samples while creating a Sales Order
+## Submitting Samples while creating a Sales Order
