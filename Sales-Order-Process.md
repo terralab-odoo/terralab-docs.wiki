@@ -24,11 +24,11 @@ At this point, TerraLab automatically generates order lines for each added test 
 
 ## Editing TerraLab Samples and Tests in existing orders
 
-When you add more TerraLab **Samples** and TerraLab **Products** to an existing order, TerraLab acts depending on the order status:
+When you *add* more TerraLab Samples or TerraLab Products to an existing order, TerraLab acts depending on the order status:
 
 If the order status is Quotation (draft) or Quotation Sent (sent), TerraLab automatically generates order lines for all added products. TerraLab also generates Tests and Test Variables for added products.
 
 If the order status is anything else, TerraLab won't generate new order lines, but it will generate Tests and Test Variables for added products.
 
-If you **remove** TerraLab Samples or Products from an existing order, TerraLab does not remove anything automatically. You must make sure that the order lines, tests and test variables are correctly configured.
+If you **remove** TerraLab Samples or TerraLab Products from an existing order, TerraLab does not remove anything automatically. You must make sure that the order lines, tests and test variables are correctly configured.
 
