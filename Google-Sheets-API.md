@@ -1,0 +1,1 @@
+Google Sheets API v4 documentation: https://developers.google.com/sheets/api/reference/rest/v4/spreadsheets.values/get
