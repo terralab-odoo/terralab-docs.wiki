@@ -17,7 +17,8 @@ Notes about deployment:
 - Copy Client ID (for example, 580360422520-uhn3g60xxxxxvitp19xxxxtfno4udf9.apps.googleusercontent.com)
 - Copy Client secret (for example, 8PZ-o3pBAvF5cc7sQxxxBsH6)
 - Enter to Odoo Dev mode
-- Go to tech settings in odoo. Edit Odoo's Google client secret and client id to match the ones you copied from Google cloud console.
+- Go to **Technical** settings menu in odoo and select **System parameters** under Parameters section.
+- Edit Odoo's Google client secret and client id to match the ones you copied from Google cloud console.
   The setting names are google_drive_client_id and google_drive_client_secret.
 - Go to Odoo settings. Under General settings locate Google Spreadsheet. Enable it.
 - In the same section enable Google Drive and and request google drive authentication token
