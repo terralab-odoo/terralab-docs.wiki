@@ -6,3 +6,4 @@ Topics:
 * [[Google Drive Setup]]
 * [[TerraLab Google Sheets]]
 * [[Google Sheets API]]
+* [[TerraLab Odoo Knowledge Base]]
