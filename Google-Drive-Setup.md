@@ -6,12 +6,12 @@ Notes about deployment:
 - Create separate google account
 - Be sure to enable google drive from general settings
 - enable Google Docs project:
--    Create a project, go to api and services, top of the screen enable apis and services. Search Google Sheets API
+-    Create a project, go to **API and services**, top of the screen enable apis and services. Search Google Sheets API
 
 
 - Must create a DESKTOP google apps app
 - Go to https://console.cloud.google.com/
-- Go to API & Services menu, then submenu Credentials
+- Go to **API & Services** menu, then submenu **Credentials**
 - Under "OAuth 2.0 Client IDs" select the Desktop application (if several)
 - Next screen will show Client ID and Client Secret
 - Copy Client ID (for example, 580360422520-uhn3g60xxxxxvitp19xxxxtfno4udf9.apps.googleusercontent.com)
