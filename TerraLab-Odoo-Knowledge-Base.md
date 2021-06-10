@@ -1,5 +1,5 @@
 We've collected here miscellaneous advice related to using TerraLab with Odoo.
 
-Odoo Command Line
+## Odoo Command Line
 
 - When using multiple arguments with the odoo-bin command line, only the last one takes effect. Instead of "odoo-bin -u terralab -u terralab_xxx" you must use "odoo-bin -u terralab,terralab_xxx". This applies to all parameters that take an argument.
