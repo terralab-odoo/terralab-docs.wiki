@@ -11,7 +11,10 @@ Notes about deployment:
 - Create a DESKTOP google apps app
 
 - Enable Google Docs project:
--    Create a project, go to **API and services**, top of the screen enable apis and services. Search Google Sheets API
+-    Create a project, 
+go to **+API and services** (top of the screen) to enable apis and services.
+- Search Google Sheets API and enable it.
+Now Google Cloud Platform notifies that credentials are needed. ("To use this API, you may need credentials. Click 'Create credentials' to get started."). Select "Create credentials" (right hand side of the screen)
 
 
 
