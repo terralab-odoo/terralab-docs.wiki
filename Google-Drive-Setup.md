@@ -1,15 +1,20 @@
 Please configure Google Drive in Odoo Settings / General Settings / Integrations / Google Drive.
+- In Odoo enable Google drive from general settings
 
 Notes about deployment:
 
 - When deploying to odoo.sh, Copy requirements.txt contents to odoo.sh github project's main folder. Not only to terralab folder
-- Create separate google account
-- Be sure to enable google drive from general settings
-- enable Google Docs project:
+- Create separate Google account and copy the configuration Excel / Google sheet to that account's Google drive
+
+- To allow TerraLab to write to Google sheet, you have to create a Google Cloud project for it
+- Go to https://console.cloud.google.com/
+- Create a DESKTOP google apps app
+
+- Enable Google Docs project:
 -    Create a project, go to **API and services**, top of the screen enable apis and services. Search Google Sheets API
 
 
-- Must create a DESKTOP google apps app
+
 - Go to https://console.cloud.google.com/
 - Go to **API & Services** menu, then submenu **Credentials**
 - Under "OAuth 2.0 Client IDs" select the Desktop application (if several)
