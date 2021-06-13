@@ -15,6 +15,11 @@ Notes about deployment:
 go to **+API and services** (top of the screen) to enable apis and services.
 - Search Google Sheets API and enable it.
 Now Google Cloud Platform notifies that credentials are needed. ("To use this API, you may need credentials. Click 'Create credentials' to get started."). Select "Create credentials" (right hand side of the screen)
+- Google Cloud Platform is now asking "Which API are you using?". Select Google Sheets API from the dropdown list.
+- For the question "What data will you be accessing?" select User data.
+- in OAuth Client ID selection you have to select the application type. Select DESKTOP application
+
+Now Google Cloud Platform is showing section "OAuth 2.0 Client IDs". Open it and look for Client ID and Client Secret.
 
 
 
