@@ -21,7 +21,7 @@ Now Google Cloud Platform notifies that credentials are needed. ("To use this AP
 
 Now Google Cloud Platform is showing section "OAuth 2.0 Client IDs". Open it and look for Client ID and Client Secret.
 
-
+You need also to go to Oauth concent screen in Google console and Publish your app.
 
 - Go to https://console.cloud.google.com/
 - Go to **API & Services** menu, then submenu **Credentials**
